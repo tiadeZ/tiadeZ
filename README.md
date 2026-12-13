@@ -1,13 +1,9 @@
-<h1 align="center">Zedait</h1>
-<h3 align="center">A backend developer from Turkiye</h3>
+<h1 align="center">tiadeZ</h1>
+<h3 align="center">A backend developer from Austria</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=zedait&label=Profile%20views&color=0e75b6&style=flat" alt="zedait" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=tiadez&label=Profile%20views&color=0e75b6&style=flat" alt="tiadez" /> </p>
 
 - Currently learning **C#, Unreal Engine**
-
-- All of my projects are available at [zedaitdev.com](zedaitdev.com)
-
-- Reach me **contact@zedaitdev.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
